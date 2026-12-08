@@ -3,3 +3,8 @@ am following a YouTube series for learning FastAPI and am commiting changes here
 
 started with dictonary as database and then migrate it to sqlite.
 used fastapi as backend as using builtin documentation checking and improving endpoints wherever needed.
+
+
+next worked on exception haddling.
+then
+now focused on routing.
