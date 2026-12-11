@@ -1,4 +1,6 @@
-from __future__ import annotations  # has to be the first line of code for python <3.14 for forward referencing
+from __future__ import (
+    annotations,
+)  # has to be the first line of code for python <3.14 for forward referencing
 
 from datetime import UTC, datetime
 
@@ -20,7 +22,9 @@ class User(Base):
         default=None,
     )
 
-    posts: Mapped[list[Post]] = relationship(back_populates="author", cascade="all, delete-orphan")
+    posts: Mapped[list[Post]] = relationship(
+        back_populates="author", cascade="all, delete-orphan"
+    )
 
     @property
     def image_path(self) -> str:
