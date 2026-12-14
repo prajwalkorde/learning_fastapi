@@ -6,4 +6,5 @@ used fastapi as backend as using builtin documentation checking and improving en
 
 
 next worked on exception haddling.
+
 then focused on routing, use of async functions for endpoints for better performance.
